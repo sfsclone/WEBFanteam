@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanteam Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>FANTEAM</h1>
+        <nav>
+            <ul>
+                <li><a href="#home" class="tab-link">Home</a></li>
+                <li><a href="#trailer" class="tab-link">Trailer</a></li>
+                <li><a href="#play" class="tab-link">Play</a></li>
+                <li><a href="#shop" class="tab-link">Shop</a></li>
+                <li><a href="#team" class="tab-link">Team</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home -->
+        <section id="home" class="tab-content">
+            <h2>CHOOSE YOUR GAMES</h2>
+            <p>Click to Play</p>
+            
+            <div class="gallery-grid">
+                <div class="grid-card">
+                    <a href="https://loner9.itch.io/our-last-hope" class="gallery-box item-1">
+                        <img src="image/ourlasthope.png" alt="Our Last Hope" class="gallery-img">
+                        <div class="overlay">Play</div>
+                    </a>
+                    <h3 class="gallery-title">Our Last Hope</h3>
+                </div>
+                
+                <div class="grid-card">
+                    <a href="#play" class="gallery-box item-2">
+                        <img src="image/game.png" alt="Kedainesia" class="gallery-img">
+                        <div class="overlay">Play</div>
+                    </a>
+                    <h3 class="gallery-title">Kedainesia</h3>
+                </div>
+
+                <div class="grid-card">
+                    <a href="https://sunless00.itch.io/mechabox" class="gallery-box item-3">
+                        <img src="image/mechabox.png" alt="Mechabox" class="gallery-img">
+                        <div class="overlay">Play</div>
+                    </a>
+                    <h3 class="gallery-title">Mechabox</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trailer -->
+        <section id="trailer" class="tab-content">
+        <h2>Trailers</h2>
+
+        <!-- Team Trailer -->
+        <div class="video-container">
+            <h3>Team Trailer</h3>
+            <iframe width="640" height="360" 
+            src="https://www.youtube.com/embed/P5sYKMvh-Tc?si=y6hKSXkCPibeI-tF" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen></iframe>
+        </div>
+
+        <!-- Game Trailer -->
+        <div class="video-container">
+            <h3>Game Trailer</h3>
+            <iframe width="640" height="360" 
+            src="https://www.youtube.com/embed/t-j3zsCJNbk?si=wOYqhIrP_NY6gykT" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen></iframe>
+        </div>
+        </section>
+
+
+
+        <!-- Play -->
+        <section id="play" class="tab-content">
+            <h2>Play the Game</h2>
+            <p>Try the game directly in your browser!</p>
+
+            <div class="iframe-wrapper">
+                <iframe 
+                    height="600" width="960"
+                    src="http://127.0.0.1:5500/game-build/index.html"
+                    frameborder="0"
+                    scrolling="no"
+                    allowfullscreen
+                    class="game-frame">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Shop -->
+        <section id="shop" class="tab-content">
+            <h2>FANTEAM Shop</h2>
+            <p>Get exclusive items, merch, and more to support our games!</p>
+
+            <div class="shop-grid">
+                <div class="shop-item">
+                    <img src="image/tshirt.png" alt="T-shirt">
+                    <h3>FANTEAM T-Shirt</h3>
+                    <p>Rp. 100.000</p>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="shop-item">
+                    <img src="image/mug.png" alt="Mug">
+                    <h3>FANTEAM Mug</h3>
+                    <p>Rp. 50.000</p>
+                    <button>Buy Now</button>
+                </div>
+
+                <div class="shop-item">
+                    <img src="image/sticker.png" alt="Poster">
+                    <h3>Sticker Pack</h3>
+                    <p>Rp. 15.000</p>
+                    <button>Buy Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team -->
+        <section id="team" class="tab-content">
+            <h2>Meet the Team</h2>
+            <div class="team-grid">
+                <div class="member">
+                    <img src="image/member3.jpg" alt="Member 1">
+                    <h3>Muhammad Zacky Alfa Rezi </h3>
+                    <p>Designer</p>
+                </div>
+                <div class="member">
+                    <img src="image/member2.jpg" alt="Member 2">
+                    <h3>Salma</h3>
+                    <p>Artist</p>
+                </div>
+                <div class="member">
+                    <img src="image/member1.jpg" alt="Member 3">
+                    <h3>Sultan Farid Sulaeman</h3>
+                    <p>Programmer</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FANTEAM | All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
